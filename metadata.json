@@ -1,0 +1,6 @@
+{
+  "name": "3D Smart Automatic Plant Watering System",
+  "description": "ระบบรดน้ำต้นไม้อัตโนมัติ 3 มิติ แบบโต้ตอบได้ พร้อมระบบตรวจวัดความชื้นในดิน ควบคุมปั๊มน้ำ ตั้งเวลา และแดชบอร์ดเรียลไทม์สำหรับสื่อการเรียนรู้ Smart Farm และ IoT",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
